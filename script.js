@@ -31,3 +31,7 @@ checkbox.addEventListener("change", (e) => {
 for (let field of textFields) {
   field.addEventListener("change", handleTextFields);
 }
+
+button[0].addEventListener("click", () => {
+  divElement.remove();
+});
