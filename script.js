@@ -32,6 +32,7 @@ for (let field of textFields) {
   field.addEventListener("change", handleTextFields);
 }
 
-button[0].addEventListener("click", () => {
+button[0].addEventListener("click", (e) => {
+  e.preventDefault();
   divElement.remove();
 });
